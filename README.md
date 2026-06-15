@@ -10,13 +10,13 @@
   <p align="center">
     A Technonogly agency fullstack website build in react, mui , bootstrap and nodejs 
     <br />
-    <a href="https://github.com/danielTan8/Easy-Consulting-react"><strong>Explore the code here »</strong></a>
+    <a href="https://github.com/ifox-byte/Easy-Consulting-react"><strong>Explore the code here »</strong></a>
     <br />
     <a href="https://wonderful-kowalevski-8c905c.netlify.app/">View Demo</a>
     ·
-    <a href="https://github.com/danielTan8/Easy-Consulting-react/issues">Report Bug</a>
+    <a href="https://github.com/ifox-byte/Easy-Consulting-react/issues">Report Bug</a>
     ·
-    <a href="https://github.com/danielTan8/Easy-Consulting-react/issues">Request Feature</a>
+    <a href="https://github.com/ifox-byte/Easy-Consulting-react/issues">Request Feature</a>
   </p>
 </div>
 
@@ -45,7 +45,7 @@ _Below is an example of how you can instruct your audience on installing and set
 
 1. Clone the repo
    ```sh
-   git clone https://github.com/danielTan8/Easy-Consulting-react
+   git clone https://github.com/ifox-byte/Easy-Consulting-react
    ```
 2. Install NPM packages
    ```sh
